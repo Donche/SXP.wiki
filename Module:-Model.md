@@ -2,12 +2,12 @@
 The **model** module describes all the data types, the different formats that they may need to take, whether they should be signed or not, etc. It also provides the database that records them. It provides the basic manager that deals with saving/modifying/searching for objects in the database, and an asynchronous wrapper on top of it.
 
 ## Subpackages
-* **api **: Interfaces for managers and entity validation
-* **factory **: Creates the managers
-* **entity **: The beans carrying data across the whole application.
-* **validator **: For validating the content of an entity.
-* **syncManager **: For storing/retrieving entities locally.
-* **Manager **: For storing/retrieving entities asynchronously, when we go distributed.
+* **api**: Interfaces for managers and entity validation
+* **factory**: Creates the managers
+* **entity**: The beans carrying data across the whole application.
+* **validator**: For validating the content of an entity.
+* **syncManager**: For storing/retrieving entities locally.
+* **Manager**: For storing/retrieving entities asynchronously, when we go distributed.
 
 ## api
 Usually data types are provided as interfaces in the module's api, but here this is not the case: they are all in **entity**.
