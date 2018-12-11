@@ -1,5 +1,5 @@
 ## Role
-The **model ** module describes all the data types, the different formats that they may need to take, whether they should be signed or not, etc. It also provides the database that records them. It provides the basic manager that deals with saving/modifying/searching for objects in the database, and an asynchronous wrapper on top of it.
+The **model** module describes all the data types, the different formats that they may need to take, whether they should be signed or not, etc. It also provides the database that records them. It provides the basic manager that deals with saving/modifying/searching for objects in the database, and an asynchronous wrapper on top of it.
 
 ## Subpackages
 * **api **: Interfaces for managers and entity validation
