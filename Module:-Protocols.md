@@ -22,4 +22,4 @@ La fiabilité de notre méthode du choix du TTP repose sur la difficulté du pro
 
 6. le numéro du TTP est **r<sub>a</sub>+r<sub>b</sub> mod N**
 
-![](https://drive.google.com/file/d/1szd75zuVIRjygOR2nRYlLsRDBlCP7I-2)
+![](https://github.com/Donche/SXP/blob/master/docs/images/TTP.PNG)
