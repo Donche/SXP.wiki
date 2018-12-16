@@ -47,4 +47,10 @@ Bugs should be tracked as issues. This is for functionalities.
 
 * Look for P2P solutions on Android
 
+## Choice of TPP
 
+* The choice of TTP is now limited to local users, without considering other users on the network.
+
+* There is no suitable measure to deal with the situation when one party disconnects during the process of selecting TTP.
+
+* The protocol for selecting TTP is now limited to two parties. It can be extended to a multi-party protocol.
