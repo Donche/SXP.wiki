@@ -9,17 +9,14 @@ With SXP users can publish what they have to offer, and find what meets their de
 * `SigmaEstablisher` implements sigma protocols.
 
 
-La fiabilité de notre méthode du choix du TTP repose sur la difficulté du problème de logarithme discret. Si l'utilisateur A et l'utilisateur B veulent signer un contrat, le choix du TTP se fait comme suit: 
+The reliability of our TTP selection method is based on the difficulty of the discrete logarithm problem. If user A and user B want to sign a contract, the choice of TTP is as follows:
 
-1. A et B se met d'accord sur un grand nombre premier P ou le probléme du logarithme discret est difficile et un générateur G du groupe cyclique **Z/pZ**.
-2. A tire aléatoirement un nombre **r<sub>a</sub>** entre 1 et (P-1) et calcule **G<sup>r<sub>a</sub></sup> mod P** qu' il l'envoie à B. de meme B tire aléatoirement un nombre **r<sub>b</sub>** entre 1 et (P-1) et calcule **G<sup>r<sub>b</sub></sup> mod P** qu' il l'envoie à A.
+1. A and B agree on a large prime number P where the problem of discrete logarithm is difficult and a generator G of the cyclic group **Z/pZ**.
+2. A randomly draws a number **r<sub>a</sub>** between 1 and (P-1) and calculates  **G<sup>r<sub>a</sub></sup> mod P** that he sends to B. Similarly B randomly draws a number **r<sub>b</sub>** between 1 and (P-1) and calculates **G<sup>r<sub>b</sub></sup> mod P** that he sends to A.
+3. A calculates **(G<sup>r<sub>b</sub></sup>)<sup>r<sub>a</sub></sup> mod P** and B calculates **(G<sup>r<sub>a</sub></sup>)<sup>r<sub>b</sub></sup> mod P**
+4. A and B exchange their random number **r<sub>a</sub>**and **r<sub>b</sub>**.
+5. A satisfies when  **(G<sup>r<sub>b</sub></sup>)<sup>r<sub>a</sub></sup> mod P** = **(G<sup>r<sub>a</sub></sup>)<sup>r<sub>b</sub></sup> mod P** and B satisfies when **(G<sup>r<sub>a</sub></sup>)<sup>r<sub>b</sub></sup> mod P** = **(G<sup>r<sub>b</sub></sup>)<sup>r<sub>a</sub></sup> mod P** [if yes, we proceed to step 6]
+6. the TTP number is **(r<sub>a</sub>+r<sub>b</sub>) mod N** [N is the number of potential TTP choices]
 
-3. A calcul le **(G<sup>r<sub>b</sub></sup>)<sup>r<sub>a</sub></sup> mod P** et B calcul  **(G<sup>r<sub>a</sub></sup>)<sup>r<sub>b</sub></sup> mod P**
-
-4. A et B échangent leur nombre aléatoire **r<sub>a</sub>** et **r<sub>b</sub>**.
-
-5. A vérifie si   **(G<sup>r<sub>b</sub></sup>)<sup>r<sub>a</sub></sup> mod P** = **(G<sup>r<sub>a</sub></sup>)<sup>r<sub>b</sub></sup> mod P** et B vérifie si **(G<sup>r<sub>a</sub></sup>)<sup>r<sub>b</sub></sup> mod P** = **(G<sup>r<sub>b</sub></sup>)<sup>r<sub>a</sub></sup> mod P** [ si oui passant à l'étape 6 ]
-
-6. le numéro du TTP est **r<sub>a</sub>+r<sub>b</sub> mod N**
 
 ![](https://github.com/Donche/SXP/blob/master/docs/images/TTP.jpg)
